@@ -1,0 +1,54 @@
+body{
+    background: #b7b4f4;
+    color: #000;
+    font-family: 'Roboto',sans-serif, Arial;    
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /*horizontal*/
+    align-items: center; /*vertical*/
+    height: 100vh; /*100% da interface*/
+}
+
+label{
+    display: block; /* um por linha */
+    font-size: 14px;
+    font-weight: bold; /*negrito*/
+    color: #101015;
+    margin-top: 16px;
+}
+
+.formulario{
+    background: #fff;
+    width: 320px;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.8);
+  /* 0-horizontal, 8 vertical, 24-embaçamento >+embaço*/
+}
+
+input{
+    width: 100%; /*ocupa toda a largura*/
+    padding: 8px;
+    margin-top: 4px;
+    border-radius: 8px;
+    border: 1px solid #CCC; /*muda a cor da borda*/
+}
+
+button{
+    width: 100%;      background: #007bff;
+    color: #fff;    padding: 16px;
+    font-size: 16px;  margin-top: 16px;
+    cursor: pointer; /* mãozinha */
+    border: none; /* remove a borda */
+    border-radius: 8px;
+    /* Novas propriedades para centralizar o ícone e o texto */
+    display: flex;             /* Ativa o modo Flexbox */
+    justify-content: center;   /* Centraliza horizontalmente */
+    align-items: center;       /* Alinha verticalmente no centro */
+    gap: 8px;                  /* Espaço de 8px entre o ícone e o texto */
+}
+button:hover{
+    background: #E4A23F;
+    color: #000;
+}
+.limpar{background: #D62516;}
