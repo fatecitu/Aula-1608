@@ -17,7 +17,7 @@
 <body>
     <div class="formulario">
         <h2>Dados do Paciente</h2>
-        <form id="formIMC">
+        <form id="formIMC" onsubmit="processaCalculo(event)">
             <!--nome-->
             <label for="nome">Nome Completo</label>
             <input type="text" id="nome" placeholder="Seu nome completo" minlength="2" maxlength="100" required
@@ -39,9 +39,12 @@
                 Limpar</button>
         </form>
     </div>
+    <div id="resultado"></div>
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>lucide.createIcons()</script>
+    <!-- JS do projeto -->
+     <script src="js/script.js"></script>
 </body>
 
 </html>

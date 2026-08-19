@@ -3,7 +3,7 @@ body{
     color: #000;
     font-family: 'Roboto',sans-serif, Arial;    
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: center; /*horizontal*/
     align-items: center; /*vertical*/
     height: 100vh; /*100% da interface*/
@@ -41,10 +41,26 @@ button{
     cursor: pointer; /* mãozinha */
     border: none; /* remove a borda */
     border-radius: 8px;
-
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
 }
 button:hover{
     background: #E4A23F;
     color: #000;
 }
 .limpar{background: #D62516;}
+
+#resultado{ /*como é um id começa por # */
+  background: #fff;
+  margin-top: 24px;
+  padding: 16px;
+  border-left: 4px solid #007bff; /*borda esquerda*/
+  display: none;
+}
+
+.marcatexto{
+    background: #ebf13a;
+    margin: 4px;
+}
